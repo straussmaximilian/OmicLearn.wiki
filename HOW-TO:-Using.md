@@ -1,26 +1,8 @@
-<!-- vscode-markdown-toc -->
-* 1. [Online Access to OmicLearn](#OnlineAccesstoOmicLearn)
-* 2. [Using OmicLearn](#UsingOmicLearn)
-* 3. [Uploading data](#Uploadingdata)
-	* 3.1. [Sample Datasets](#SampleDatasets)
-* 4. [Sidebar: Selecting Parameters](#Sidebar:SelectingParameters)
-* 5. [Main Window: Selecting data, define workflow, and explore results](#MainWindow:Selectingdatadefineworkflowandexploreresults)
-	* 5.1. [Data Selection](#DataSelection)
-	* 5.2. [Running the Workflow](#RunningtheWorkflow)
-	* 5.3. [Analysis results and plots](#Analysisresultsandplots)
-	* 5.4. [Checking the Session History](#CheckingtheSessionHistory)
-* 6. [Cite us & Report bugs](#CiteusReportbugs)
-
-<!-- vscode-markdown-toc-config
-	numbering=true
-	autoSave=true
-	/vscode-markdown-toc-config -->
-<!-- /vscode-markdown-toc -->
-##  1. <a name='OnlineAccesstoOmicLearn'></a>Online Access to OmicLearn
+## Online Access to OmicLearn
 
 🟢 <a href="https://share.streamlit.io/omicera/omiclearn/omic_learn.py" target="_blank">Streamlit Share</a>
 
-##  2. <a name='UsingOmicLearn'></a>Using OmicLearn
+## Using OmicLearn
 **OmicLearn** enables researchers and scientists to explore the latest algorithms in machine learning (ML) for their usage in proteomics/transcriptomics.
 
 The core steps of the pipeline are  `Preprocessing`, `Missing Value Imputation`, `Feature Selection`, `Classification`, and `Validation` of selected method/algorithms and are presented in the flowchart below:
@@ -29,7 +11,7 @@ The core steps of the pipeline are  `Preprocessing`, `Missing Value Imputation`,
 
 _**Figure 1:** Main steps for the workflow of OmicLearn at a glance_
 
-##  3. <a name='Uploadingdata'></a>Uploading data
+## Uploading data
 
 Own data can be uploaded via dragging and dropping on the file menu or clicking the link.
 The data should be formatted according to the following conventions:
@@ -56,7 +38,7 @@ Then, you might consider using the methods listed on the left sidebar for the im
 _**Figure 3:** Missing value warning_
 
 
-###  3.1. <a name='SampleDatasets'></a>Sample Datasets
+### Sample Datasets
 
 OmicLearn has several sample [datasets](https://github.com/OmicEra/OmicLearn/tree/master/data) included that can be used for exploring the analysis, which can be selected from the dropdown menu.
 
@@ -76,7 +58,7 @@ Here is the list of sample datasets available:
 >
 > 🔗 **Source:** -
 
-##  4. <a name='Sidebar:SelectingParameters'></a>Sidebar: Selecting Parameters
+## Sidebar: Selecting Parameters
 
 OmicLearn has a large variety of options to choose from which are detailed in the [methods wiki](https://github.com/OmicEra/OmicLearn/wiki/METHODS).  The parameters can be selected in the sidebar.
 
@@ -86,9 +68,9 @@ Moreover, after changing the parameters, you are asked to re-run the analysis. E
 
 _**Figure 4:** OmicLearn sidebar options_
 
-##  5. <a name='MainWindow:Selectingdatadefineworkflowandexploreresults'></a>Main Window: Selecting data, define workflow, and explore results
+## Main Window: Selecting data, define workflow, and explore results
 
-###  5.1. <a name='DataSelection'></a>Data Selection
+### Data Selection
 
 After uploading the data, the data will be displayed within the OmicLearn window and can be explored. The dropdown menu `Subset` allows you to specify a subset of data based on values within a column. This way, you can exclude data that should not be used at all. An example use case could be that you collected data from different sites and want to exclude a site.
 
@@ -122,10 +104,10 @@ The option `Cohort comparison` allows comparing results over different cohorts (
 
 _**Figure 9:** Selections on the dataset_
 
-###  5.2. <a name='RunningtheWorkflow'></a>Running the Workflow
+### Running the Workflow
 After selecting all parameters you are able to execute the workflow by clicking the `Run Analysis` button.
 
-###  5.3. <a name='Analysisresultsandplots'></a>Analysis results and plots
+### Analysis results and plots
 Once the analysis is completed, OmicLearn automatically generates the plots together with a table showing the results of each validation run. The plots are downloadable as `.pdf` and `.svg` format in addition to the `.png` format provided by Plotly.
 
 ![FeatAtt_Chart](https://user-images.githubusercontent.com/49681382/106892562-48daf400-66fd-11eb-9b05-5d765c283267.png)
@@ -152,7 +134,7 @@ OmicLearn generates a `Summary` to describe the method. This can be used for a m
 
 _**Figure 13:** Results table of the analysis, its download option, and auto-generated `Summary` text_
 
-###  5.4. <a name='CheckingtheSessionHistory'></a>Checking the Session History
+### Checking the Session History
 
 Each analysis run will be appended to the `Session History` so that you can investigate the different results for different parameter sets.
 
@@ -160,7 +142,7 @@ Each analysis run will be appended to the `Session History` so that you can inve
 
 _**Figure 14:** Session history table and download option_
 
-##  6. <a name='CiteusReportbugs'></a>Cite us & Report bugs
+## Cite us & Report bugs
 
 At the end of the analysis, you find a footnote for reporting bugs. Also, there is information on how to cite OmicLearn in your work if you find it useful.
 
