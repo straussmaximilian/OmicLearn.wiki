@@ -1,41 +1,40 @@
-## **Table of Contents**
-- [Installation instructions](#installation-instructions)
-- [Running](#running)
-- [Running with Docker](#running-with-docker)
+<!-- vscode-markdown-toc -->
+* 1. [Online Access](#OnlineAccess)
+* 2. [Local Installation](#LocalInstallation)
+	* 2.1. [One-click Installation](#One-clickInstallation)
+	* 2.2. [Python Installation](#PythonInstallation)
 
----
+<!-- vscode-markdown-toc-config
+	numbering=true
+	autoSave=true
+	/vscode-markdown-toc-config -->
+<!-- /vscode-markdown-toc -->
+##  1. <a name='OnlineAccess'></a>Online Access
 
-## Installation instructions
+🟢  <a href="https://omiclearn.com" target="_blank"> OmicLearn.com </a>
 
-> We highly recommend the [Anaconda](https://docs.conda.io/projects/conda/en/latest/user-guide/install/) or [Miniconda](https://docs.conda.io/en/latest/miniconda.html) Python distribution which comes with a powerful package manager. 
->
-> It is strongly recommended to install OmicLearn in its own environment.
+This is an online version hosted by streamlit using free cloud resources, which might have limited performance. Use the local installation to run OmicLearn on your own hardware.
 
-1. Redirect to the folder of choice and clone the repository: `git clone https://github.com/OmicEra/OmicLearn`
-2. Install the required packages with `conda env create --file environment.yml`
-3. Activate the environment with  `conda activate omic_learn`
+##  2. <a name='LocalInstallation'></a>Local Installation
 
-## Running
+###  2.1. <a name='One-clickInstallation'></a>One-click Installation
 
-- To run OmicLearn, type the following command:
+You can use the one-click installer to install OmicLearn as an application locally.
+Click on one of the links below to download the latest release for:
 
-`streamlit run omic_learn.py --browser.gatherUsageStats False`
+[**Windows**](https://github.com/OmicEra/OmicLearn/releases/latest/download/omiclearn_gui_installer_windows.exe), [**macOS**](https://github.com/OmicEra/OmicLearn/releases/latest/download/omiclearn_gui_installer_macos.pkg), [**Linux**](https://github.com/OmicEra/OmicLearn/releases/latest/download/omiclearn_gui_installer_linux.deb)
 
-[Streamlit](https://www.streamlit.io/) gathers usage statistics per default, which we disable with this command.
+###  2.2. <a name='PythonInstallation'></a>Python Installation
 
-> **Note:** A vanilla streamlit installation will show a menu bar in the upper left corner that offers additional functionality, such as recording screencasts. 
->
-> For OmicLearn, this functionality is disabled. 
+- It is strongly recommended to install OmicLearn in its own environment using [Anaconda](https://docs.conda.io/projects/conda/en/latest/user-guide/install/) or [Miniconda](https://docs.conda.io/en/latest/miniconda.html).
 
-## Running with Docker
+  1. Redirect to the folder of choice and clone the repository: `git clone https://github.com/OmicEra/OmicLearn`
+  2. Create a new environment for OmicLearn: `conda create --name omic_learn python=3.9`
+  3. Activate the environment with  `conda activate omic_learn`
+  4. Install OmicLearn with `pip install .`
 
-A docker instance should have at least 4 GB of memory. 
-To build the docker, navigate to the OmicLearn directory: 
+- After a successful installation, type the following command to run OmicLearn:
 
-* `docker-compose build`
+  `python -m omiclearn`
 
-To run the docker container type:
-
-* `docker-compose up`
-
-* The OmicLearn page will be accessible via [`http://localhost:8501`](http://localhost:8501)
+ - After starting the streamlit server, the OmicLearn page should be automatically opened in your browser (Default link: [`http://localhost:8501`](http://localhost:8501)

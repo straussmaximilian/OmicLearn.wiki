@@ -1,19 +1,21 @@
-## **Table of Contents**
+<!-- vscode-markdown-toc -->
+* 1. [Version History](#VersionHistory)
+	* 1.1. [- `v1.1.3`](#v1.1.3)
+	* 1.2. [- `v1.1.2`](#v1.1.2)
+	* 1.3. [- `v1.1.1`](#v1.1.1)
+	* 1.4. [- `v1.1.0`](#v1.1.0)
+	* 1.5. [- `v1.0.0`](#v1.0.0)
 
-- [Version History](#version-history)
-  * [- `v1.1.3`](#--v113)
-  * [- `v1.1.2`](#--v112)
-  * [- `v1.1.1`](#--v111)
-  * [- `v1.1.0`](#--v110)
-  * [- `v1.0.0`](#--v100)
-  
----
-
-## Version History
+<!-- vscode-markdown-toc-config
+	numbering=true
+	autoSave=true
+	/vscode-markdown-toc-config -->
+<!-- /vscode-markdown-toc -->
+##  1. <a name='VersionHistory'></a>Version History
 
 On this page, you might find the list of the previous releases of **OmicLearn** and the notes and significant changes made within the versions.
 
-### - `v1.1.3`
+###  1.1. <a name='v1.1.3'></a>- `v1.1.3`
 
 > 📅  May 2022
 >
@@ -23,9 +25,10 @@ On this page, you might find the list of the previous releases of **OmicLearn** 
 >
 > - [x] Several packages are upgraded to their latest version!
 > - [x] The code prettifier and formatter are used to make it more readable!
+> - [x] One-click installers
 >
 
-### - `v1.1.2`
+###  1.2. <a name='v1.1.2'></a>- `v1.1.2`
 
 > 📅  February 2022
 >
@@ -35,7 +38,7 @@ On this page, you might find the list of the previous releases of **OmicLearn** 
 > - [x] TSV (Tab [\t] Separated Value) File support has been added!
 >
 
-### - `v1.1.1`
+###  1.3. <a name='v1.1.1'></a>- `v1.1.1`
 
 > 📅  October 2021
 >
@@ -47,7 +50,7 @@ On this page, you might find the list of the previous releases of **OmicLearn** 
 >
 
 
-### - `v1.1.0`
+###  1.4. <a name='v1.1.0'></a>- `v1.1.0`
 
 > 📅 July 2021
 >
@@ -61,7 +64,7 @@ On this page, you might find the list of the previous releases of **OmicLearn** 
 
 <br>
 
-### - `v1.0.0`
+###  1.5. <a name='v1.0.0'></a>- `v1.0.0`
 
 > 📅 March 2021
 >
